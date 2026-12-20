@@ -1,0 +1,4635 @@
+[
+  {
+    "id": "T001",
+    "group": "pilot",
+    "f": "t*t*(2+t*t)+log1p(t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T002",
+    "group": "pilot",
+    "f": "t*t*(2+t+t**4+t**8+t**10)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T003",
+    "group": "pilot",
+    "f": "log1p(t*t+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "P",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T004",
+    "group": "pilot",
+    "f": "expm1(t*t/3)+atan(t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T005",
+    "group": "pilot",
+    "f": "atan(t*t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "P",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T006",
+    "group": "pilot",
+    "f": "atan(t*t)/(2+atan(t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T007",
+    "group": "pilot",
+    "f": "sinh(t)**2+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T008",
+    "group": "pilot",
+    "f": "t*t+sin(t)**4+t**8",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "P",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T009",
+    "group": "pilot",
+    "f": "t*t*(3-t+t**2)+expm1(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T010",
+    "group": "pilot",
+    "f": "t**4/(1+t*t)+atan(t**8)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "P",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T011",
+    "group": "pilot",
+    "f": "t*t*exp(t/3)+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T012",
+    "group": "pilot",
+    "f": "t**6+t*t/10+atan(t**8)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "P",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T013",
+    "group": "polynomial",
+    "f": "t*t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T014",
+    "group": "polynomial",
+    "f": "t*t+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T015",
+    "group": "polynomial",
+    "f": "t*t+t**6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T016",
+    "group": "polynomial",
+    "f": "t*t+t**4+t**8",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T017",
+    "group": "polynomial",
+    "f": "t*t*(1+t**4)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T018",
+    "group": "polynomial",
+    "f": "t*t*(1+t*t)**3",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T019",
+    "group": "polynomial",
+    "f": "t*t+t**8+t**10",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T020",
+    "group": "polynomial",
+    "f": "t*t*(1+t**6)**3",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T021",
+    "group": "polynomial",
+    "f": "t*t*(1+t*t+t**6)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T022",
+    "group": "polynomial",
+    "f": "t*t*(2+t**2+t**8)**3",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T023",
+    "group": "flat",
+    "f": "t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T024",
+    "group": "flat",
+    "f": "t**6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T025",
+    "group": "flat",
+    "f": "t**8",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T026",
+    "group": "flat",
+    "f": "t**12",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T027",
+    "group": "flat",
+    "f": "t**4+t**6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T028",
+    "group": "flat",
+    "f": "t**6+t**10",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T029",
+    "group": "flat",
+    "f": "t**8+t**14+t**18",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T030",
+    "group": "flat",
+    "f": "t**4*(1+t*t)**3",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T031",
+    "group": "flat",
+    "f": "t**6*(1+t**4)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T032",
+    "group": "flat",
+    "f": "t**10*(1+t*t+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T033",
+    "group": "skew",
+    "f": "t*t*(1-t+t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "B",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T034",
+    "group": "skew",
+    "f": "t*t*(2+t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T035",
+    "group": "skew",
+    "f": "t*t*(2-t+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "B",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T036",
+    "group": "skew",
+    "f": "t*t*(2+t**3+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T037",
+    "group": "skew",
+    "f": "t*t*(1-t**3+t**6+t**8)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T038",
+    "group": "skew",
+    "f": "t**4*(1+t+t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "B",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T039",
+    "group": "skew",
+    "f": "t**4*(1-t**3+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T040",
+    "group": "skew",
+    "f": "t**6*(2+t**3+t**6+t**10)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "B",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T041",
+    "group": "skew",
+    "f": "t*t*(1+t+t*t+t**8)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T042",
+    "group": "skew",
+    "f": "t*t*(1-t+t*t+t**4+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "B",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T043",
+    "group": "rational",
+    "f": "t*t/(1+t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "C",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T044",
+    "group": "rational",
+    "f": "t**4/(1+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T045",
+    "group": "rational",
+    "f": "t**6/(1+t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "C",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T046",
+    "group": "rational",
+    "f": "t*t/(1+t*t)**0.5",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T047",
+    "group": "rational",
+    "f": "t**4/(1+t*t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T048",
+    "group": "rational",
+    "f": "t**8/(1+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "C",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T049",
+    "group": "rational",
+    "f": "t**6/(1+t*t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T050",
+    "group": "rational",
+    "f": "t**4/(1+t*t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "C",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T051",
+    "group": "rational",
+    "f": "t*t*(1+t*t)/(1+t*t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T052",
+    "group": "rational",
+    "f": "t**6/(1+t*t+t**4+t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "C",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T053",
+    "group": "exp",
+    "f": "expm1(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T054",
+    "group": "exp",
+    "f": "1-exp(-t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T055",
+    "group": "exp",
+    "f": "expm1(t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T056",
+    "group": "exp",
+    "f": "expm1(t*t)+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T057",
+    "group": "exp",
+    "f": "t*t*exp(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T058",
+    "group": "exp",
+    "f": "t**4*exp(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T059",
+    "group": "exp",
+    "f": "t*t*expm1(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T060",
+    "group": "exp",
+    "f": "1-exp(-t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T061",
+    "group": "exp",
+    "f": "t*t+1-exp(-t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T062",
+    "group": "exp",
+    "f": "expm1(t*t/(1+t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T063",
+    "group": "log",
+    "f": "log1p(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T064",
+    "group": "log",
+    "f": "log1p(t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T065",
+    "group": "log",
+    "f": "log1p(t*t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T066",
+    "group": "log",
+    "f": "log1p(log1p(t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T067",
+    "group": "log",
+    "f": "log1p(t*t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T068",
+    "group": "log",
+    "f": "t*t*log1p(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T069",
+    "group": "log",
+    "f": "t*t+log1p(t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T070",
+    "group": "log",
+    "f": "log1p(t*t/(1+t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T071",
+    "group": "log",
+    "f": "log1p(t*t*exp(t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T072",
+    "group": "log",
+    "f": "log1p(t**4)**3",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T073",
+    "group": "hyperbolic",
+    "f": "sinh(t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T074",
+    "group": "hyperbolic",
+    "f": "cosh(t)-1",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T075",
+    "group": "hyperbolic",
+    "f": "tanh(t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T076",
+    "group": "hyperbolic",
+    "f": "asinh(t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T077",
+    "group": "hyperbolic",
+    "f": "t*sinh(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T078",
+    "group": "hyperbolic",
+    "f": "t*tanh(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T079",
+    "group": "hyperbolic",
+    "f": "t*asinh(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T080",
+    "group": "hyperbolic",
+    "f": "tanh(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T081",
+    "group": "hyperbolic",
+    "f": "sinh(t*t)+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T082",
+    "group": "hyperbolic",
+    "f": "log(cosh(t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T083",
+    "group": "trig",
+    "f": "sin(t)**2",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "D",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T084",
+    "group": "trig",
+    "f": "tan(t)**2",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.5,
+    "b": 1.125,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T085",
+    "group": "trig",
+    "f": "1-cos(t)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "D",
+    "mode": "single",
+    "a": -0.375,
+    "b": 2.25,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T086",
+    "group": "trig",
+    "f": "t*sin(t)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.125,
+    "b": 1.5,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T087",
+    "group": "trig",
+    "f": "t*tan(t)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.625,
+    "b": 1.0,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T088",
+    "group": "trig",
+    "f": "sin(t)**4+t*t",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "D",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T089",
+    "group": "trig",
+    "f": "sin(t)*tan(t)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.5,
+    "b": 1.125,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T090",
+    "group": "trig",
+    "f": "sin(t)**2/(1+cos(t)**2)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "D",
+    "mode": "single",
+    "a": -0.375,
+    "b": 2.25,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T091",
+    "group": "trig",
+    "f": "t*t*(1-cos(t))",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.125,
+    "b": 1.5,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T092",
+    "group": "trig",
+    "f": "expm1(sin(t)**2)",
+    "interval": [
+      -1.25,
+      1.375
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "D",
+    "mode": "single",
+    "a": -1.625,
+    "b": 1.0,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T093",
+    "group": "inverse",
+    "f": "atan(t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T094",
+    "group": "inverse",
+    "f": "t*atan(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T095",
+    "group": "inverse",
+    "f": "atan(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T096",
+    "group": "inverse",
+    "f": "atan(t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T097",
+    "group": "inverse",
+    "f": "atan(t)**4+t**6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T098",
+    "group": "inverse",
+    "f": "atan(log1p(t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T099",
+    "group": "inverse",
+    "f": "t*t*atan(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T100",
+    "group": "inverse",
+    "f": "atan(t*t/(1+t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T101",
+    "group": "inverse",
+    "f": "asinh(atan(t))**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T102",
+    "group": "inverse",
+    "f": "atan(sinh(t))**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T103",
+    "group": "narrow",
+    "f": "sqrt(1+10000*t*t)-1",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T104",
+    "group": "narrow",
+    "f": "log1p(1000000*t*t+t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T105",
+    "group": "narrow",
+    "f": "atan(100000*t*t)+t*t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T106",
+    "group": "narrow",
+    "f": "10000*t*t+expm1(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T107",
+    "group": "narrow",
+    "f": "t*t+sqrt(t*t+1e-12)-1e-6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T108",
+    "group": "narrow",
+    "f": "t**4+log1p(10000*t**6)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T109",
+    "group": "narrow",
+    "f": "tanh(100*t)**2+t*t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T110",
+    "group": "narrow",
+    "f": "log1p(10000*t*t)**2+t**6",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "A",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T111",
+    "group": "narrow",
+    "f": "t*atan(100000*t)+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T112",
+    "group": "narrow",
+    "f": "t*t/(1e-10+t*t)+t**4",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "A",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T113",
+    "group": "asymmetric",
+    "f": "expm1(t)-t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "E",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T114",
+    "group": "asymmetric",
+    "f": "expm1(-t)+t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T115",
+    "group": "asymmetric",
+    "f": "t*expm1(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "E",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T116",
+    "group": "asymmetric",
+    "f": "expm1(t)**2",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T117",
+    "group": "asymmetric",
+    "f": "expm1(t)**4+t*t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T118",
+    "group": "asymmetric",
+    "f": "t*t*exp(t/2)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.625,
+    "proof": "E",
+    "mode": "single",
+    "a": -0.875,
+    "b": 2.625,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T119",
+    "group": "asymmetric",
+    "f": "t**4*exp(-t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.25,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.75,
+    "b": 1.75,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T120",
+    "group": "asymmetric",
+    "f": "t**6*exp(t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.875,
+    "proof": "E",
+    "mode": "single",
+    "a": -0.625,
+    "b": 2.875,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T121",
+    "group": "asymmetric",
+    "f": "t*t/(3+t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.125,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.375,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T122",
+    "group": "asymmetric",
+    "f": "t*t/(3-t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": true,
+    "shift": -0.375,
+    "proof": "E",
+    "mode": "single",
+    "a": -1.875,
+    "b": 1.625,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T123",
+    "group": "kink",
+    "f": "abs(t)",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.625,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.375,
+    "b": 1.875,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T124",
+    "group": "kink",
+    "f": "abs(t)+t*t",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": -0.25,
+    "proof": "K",
+    "mode": "single",
+    "a": -1.25,
+    "b": 1.0,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T125",
+    "group": "kink",
+    "f": "abs(t)+t**4",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.875,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.125,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T126",
+    "group": "kink",
+    "f": "abs(t)+t/2",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.125,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.875,
+    "b": 1.375,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T127",
+    "group": "kink",
+    "f": "abs(t)+sin(t)**2",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": -0.375,
+    "proof": "K",
+    "mode": "single",
+    "a": -1.375,
+    "b": 0.875,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T128",
+    "group": "kink",
+    "f": "log1p(abs(t))",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.625,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.375,
+    "b": 1.875,
+    "solutions": [
+      [
+        0.625,
+        0.625
+      ]
+    ]
+  },
+  {
+    "id": "T129",
+    "group": "kink",
+    "f": "sqrt(abs(t))",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": -0.25,
+    "proof": "K",
+    "mode": "single",
+    "a": -1.25,
+    "b": 1.0,
+    "solutions": [
+      [
+        -0.25,
+        -0.25
+      ]
+    ]
+  },
+  {
+    "id": "T130",
+    "group": "kink",
+    "f": "expm1(abs(t))",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.875,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.125,
+    "b": 2.125,
+    "solutions": [
+      [
+        0.875,
+        0.875
+      ]
+    ]
+  },
+  {
+    "id": "T131",
+    "group": "kink",
+    "f": "abs(t)/(1+abs(t))",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": 0.125,
+    "proof": "K",
+    "mode": "single",
+    "a": -0.875,
+    "b": 1.375,
+    "solutions": [
+      [
+        0.125,
+        0.125
+      ]
+    ]
+  },
+  {
+    "id": "T132",
+    "group": "kink",
+    "f": "abs(t)*(2+t+t*t)",
+    "interval": [
+      -1.0,
+      1.25
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0.0,
+    "local": [],
+    "diff": false,
+    "shift": -0.375,
+    "proof": "K",
+    "mode": "single",
+    "a": -1.375,
+    "b": 0.875,
+    "solutions": [
+      [
+        -0.375,
+        -0.375
+      ]
+    ]
+  },
+  {
+    "id": "T133",
+    "group": "edge",
+    "f": "t",
+    "interval": [
+      0,
+      3
+    ],
+    "roots": [
+      0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": 0.0,
+    "b": 3.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T134",
+    "group": "edge",
+    "f": "-t",
+    "interval": [
+      -2,
+      1
+    ],
+    "roots": [
+      1
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -2.0,
+    "b": 1.0,
+    "solutions": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "T135",
+    "group": "edge",
+    "f": "exp(t)",
+    "interval": [
+      -1,
+      2
+    ],
+    "roots": [
+      -1
+    ],
+    "optimum": 0.36787944117144233,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -1.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        -1.0,
+        -1.0
+      ]
+    ]
+  },
+  {
+    "id": "T136",
+    "group": "edge",
+    "f": "log(t)",
+    "interval": [
+      0.5,
+      4
+    ],
+    "roots": [
+      0.5
+    ],
+    "optimum": -0.6931471805599453,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": 0.5,
+    "b": 4.0,
+    "solutions": [
+      [
+        0.5,
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "T137",
+    "group": "edge",
+    "f": "1/t",
+    "interval": [
+      1,
+      4
+    ],
+    "roots": [
+      4
+    ],
+    "optimum": 0.25,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": 1.0,
+    "b": 4.0,
+    "solutions": [
+      [
+        4.0,
+        4.0
+      ]
+    ]
+  },
+  {
+    "id": "T138",
+    "group": "edge",
+    "f": "sqrt(t)",
+    "interval": [
+      0.25,
+      2
+    ],
+    "roots": [
+      0.25
+    ],
+    "optimum": 0.5,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": 0.25,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.25,
+        0.25
+      ]
+    ]
+  },
+  {
+    "id": "T139",
+    "group": "edge",
+    "f": "t**3",
+    "interval": [
+      -2,
+      1
+    ],
+    "roots": [
+      -2
+    ],
+    "optimum": -8,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -2.0,
+    "b": 1.0,
+    "solutions": [
+      [
+        -2.0,
+        -2.0
+      ]
+    ]
+  },
+  {
+    "id": "T140",
+    "group": "edge",
+    "f": "-t**5",
+    "interval": [
+      -1,
+      2
+    ],
+    "roots": [
+      2
+    ],
+    "optimum": -32,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -1.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "id": "T141",
+    "group": "edge",
+    "f": "atan(t)",
+    "interval": [
+      -1,
+      2
+    ],
+    "roots": [
+      -1
+    ],
+    "optimum": -0.7853981633974483,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -1.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        -1.0,
+        -1.0
+      ]
+    ]
+  },
+  {
+    "id": "T142",
+    "group": "edge",
+    "f": "t+sin(t)",
+    "interval": [
+      -2,
+      1
+    ],
+    "roots": [
+      -2
+    ],
+    "optimum": -2.909297426825682,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "F",
+    "mode": "single",
+    "a": -2.0,
+    "b": 1.0,
+    "solutions": [
+      [
+        -2.0,
+        -2.0
+      ]
+    ]
+  },
+  {
+    "id": "T143",
+    "group": "scale",
+    "f": "1e12+t*t",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 1000000000000.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T144",
+    "group": "scale",
+    "f": "1e9+expm1(t*t)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 1000000000.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T145",
+    "group": "scale",
+    "f": "1e8+log1p(t**4)",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 100000000.0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T146",
+    "group": "scale",
+    "f": "1e-18*t*t+t**8+t**12",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T147",
+    "group": "scale",
+    "f": "1e-12*t*t*(1+t**6+atan(t*t))",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T148",
+    "group": "scale",
+    "f": "1e12*t*t+t**4+t**14",
+    "interval": [
+      -1.5,
+      2.0
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "G",
+    "mode": "single",
+    "a": -1.5,
+    "b": 2.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T149",
+    "group": "plateau",
+    "f": "(abs(t-0.25)+abs(t+0.25)-0.5)**2",
+    "interval": [
+      -2.0,
+      1.5
+    ],
+    "roots": [
+      [
+        -0.25,
+        0.25
+      ]
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": false,
+    "shift": 0.0,
+    "proof": "H",
+    "mode": "single",
+    "a": -2.0,
+    "b": 1.5,
+    "solutions": [
+      [
+        -0.25,
+        0.25
+      ]
+    ]
+  },
+  {
+    "id": "T150",
+    "group": "plateau",
+    "f": "abs(t)+abs(t-1)",
+    "interval": [
+      -1.0,
+      3.0
+    ],
+    "roots": [
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "optimum": 1,
+    "local": [],
+    "diff": false,
+    "shift": 0.0,
+    "proof": "H",
+    "mode": "single",
+    "a": -1.0,
+    "b": 3.0,
+    "solutions": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "T151",
+    "group": "multiple",
+    "f": "sin(t)",
+    "interval": [
+      0,
+      12.566370614359172
+    ],
+    "roots": [
+      4.71238898038469,
+      10.995574287564276
+    ],
+    "optimum": -1,
+    "local": [
+      0.0
+    ],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M1",
+    "mode": "multi",
+    "a": 0.0,
+    "b": 12.566370614359172,
+    "solutions": [
+      [
+        4.71238898038469,
+        4.71238898038469
+      ],
+      [
+        10.995574287564276,
+        10.995574287564276
+      ]
+    ]
+  },
+  {
+    "id": "T152",
+    "group": "isolated",
+    "f": "sin(t)",
+    "interval": [
+      3.141592653589793,
+      6.283185307179586
+    ],
+    "roots": [
+      4.71238898038469
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M1",
+    "mode": "window",
+    "a": 3.141592653589793,
+    "b": 6.283185307179586,
+    "solutions": [
+      [
+        4.71238898038469,
+        4.71238898038469
+      ]
+    ]
+  },
+  {
+    "id": "T153",
+    "group": "isolated",
+    "f": "sin(t)",
+    "interval": [
+      9.42477796076938,
+      12.566370614359172
+    ],
+    "roots": [
+      10.995574287564276
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M1",
+    "mode": "window",
+    "a": 9.42477796076938,
+    "b": 12.566370614359172,
+    "solutions": [
+      [
+        10.995574287564276,
+        10.995574287564276
+      ]
+    ]
+  },
+  {
+    "id": "T154",
+    "group": "multiple",
+    "f": "t**4/4-t**3/3-t*t",
+    "interval": [
+      -2,
+      3
+    ],
+    "roots": [
+      2.0
+    ],
+    "optimum": -2.6666666666666665,
+    "local": [
+      -1.0
+    ],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M2",
+    "mode": "multi",
+    "a": -2.0,
+    "b": 3.0,
+    "solutions": [
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "id": "T155",
+    "group": "isolated",
+    "f": "t**4/4-t**3/3-t*t",
+    "interval": [
+      -2,
+      0
+    ],
+    "roots": [
+      -1.0
+    ],
+    "optimum": -0.4166666666666667,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M2",
+    "mode": "window",
+    "a": -2.0,
+    "b": 0.0,
+    "solutions": [
+      [
+        -1.0,
+        -1.0
+      ]
+    ]
+  },
+  {
+    "id": "T156",
+    "group": "isolated",
+    "f": "t**4/4-t**3/3-t*t",
+    "interval": [
+      0,
+      3
+    ],
+    "roots": [
+      2.0
+    ],
+    "optimum": -2.6666666666666665,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M2",
+    "mode": "window",
+    "a": 0.0,
+    "b": 3.0,
+    "solutions": [
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "id": "T157",
+    "group": "multiple",
+    "f": "(t*t-1)**2",
+    "interval": [
+      -2,
+      2
+    ],
+    "roots": [
+      -1.0,
+      1.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M3",
+    "mode": "multi",
+    "a": -2.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        -1.0,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "T158",
+    "group": "isolated",
+    "f": "(t*t-1)**2",
+    "interval": [
+      -2,
+      0
+    ],
+    "roots": [
+      -1.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M3",
+    "mode": "window",
+    "a": -2.0,
+    "b": 0.0,
+    "solutions": [
+      [
+        -1.0,
+        -1.0
+      ]
+    ]
+  },
+  {
+    "id": "T159",
+    "group": "isolated",
+    "f": "(t*t-1)**2",
+    "interval": [
+      0,
+      2
+    ],
+    "roots": [
+      1.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M3",
+    "mode": "window",
+    "a": 0.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "T160",
+    "group": "multiple",
+    "f": "cos(t)",
+    "interval": [
+      -6.283185307179586,
+      6.283185307179586
+    ],
+    "roots": [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M4",
+    "mode": "multi",
+    "a": -6.283185307179586,
+    "b": 6.283185307179586,
+    "solutions": [
+      [
+        -3.141592653589793,
+        -3.141592653589793
+      ],
+      [
+        3.141592653589793,
+        3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T161",
+    "group": "isolated",
+    "f": "cos(t)",
+    "interval": [
+      -6.283185307179586,
+      0
+    ],
+    "roots": [
+      -3.141592653589793
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M4",
+    "mode": "window",
+    "a": -6.283185307179586,
+    "b": 0.0,
+    "solutions": [
+      [
+        -3.141592653589793,
+        -3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T162",
+    "group": "isolated",
+    "f": "cos(t)",
+    "interval": [
+      0,
+      6.283185307179586
+    ],
+    "roots": [
+      3.141592653589793
+    ],
+    "optimum": -1,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M4",
+    "mode": "window",
+    "a": 0.0,
+    "b": 6.283185307179586,
+    "solutions": [
+      [
+        3.141592653589793,
+        3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T163",
+    "group": "multiple",
+    "f": "sin(t)**2",
+    "interval": [
+      -4,
+      4
+    ],
+    "roots": [
+      -3.141592653589793,
+      0.0,
+      3.141592653589793
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M5",
+    "mode": "multi",
+    "a": -4.0,
+    "b": 4.0,
+    "solutions": [
+      [
+        -3.141592653589793,
+        -3.141592653589793
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        3.141592653589793,
+        3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T164",
+    "group": "isolated",
+    "f": "sin(t)**2",
+    "interval": [
+      -4,
+      -2
+    ],
+    "roots": [
+      -3.141592653589793
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M5",
+    "mode": "window",
+    "a": -4.0,
+    "b": -2.0,
+    "solutions": [
+      [
+        -3.141592653589793,
+        -3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T165",
+    "group": "isolated",
+    "f": "sin(t)**2",
+    "interval": [
+      -1,
+      1
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M5",
+    "mode": "window",
+    "a": -1.0,
+    "b": 1.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T166",
+    "group": "isolated",
+    "f": "sin(t)**2",
+    "interval": [
+      2,
+      4
+    ],
+    "roots": [
+      3.141592653589793
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M5",
+    "mode": "window",
+    "a": 2.0,
+    "b": 4.0,
+    "solutions": [
+      [
+        3.141592653589793,
+        3.141592653589793
+      ]
+    ]
+  },
+  {
+    "id": "T167",
+    "group": "multiple",
+    "f": "(t*t-4)**2*t*t",
+    "interval": [
+      -3,
+      3
+    ],
+    "roots": [
+      -2.0,
+      0.0,
+      2.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M6",
+    "mode": "multi",
+    "a": -3.0,
+    "b": 3.0,
+    "solutions": [
+      [
+        -2.0,
+        -2.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "id": "T168",
+    "group": "isolated",
+    "f": "(t*t-4)**2*t*t",
+    "interval": [
+      -3,
+      -1.5
+    ],
+    "roots": [
+      -2.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M6",
+    "mode": "window",
+    "a": -3.0,
+    "b": -1.5,
+    "solutions": [
+      [
+        -2.0,
+        -2.0
+      ]
+    ]
+  },
+  {
+    "id": "T169",
+    "group": "isolated",
+    "f": "(t*t-4)**2*t*t",
+    "interval": [
+      -1,
+      1
+    ],
+    "roots": [
+      0.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M6",
+    "mode": "window",
+    "a": -1.0,
+    "b": 1.0,
+    "solutions": [
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": "T170",
+    "group": "isolated",
+    "f": "(t*t-4)**2*t*t",
+    "interval": [
+      1.5,
+      3
+    ],
+    "roots": [
+      2.0
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M6",
+    "mode": "window",
+    "a": 1.5,
+    "b": 3.0,
+    "solutions": [
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "id": "T171",
+    "group": "multiple",
+    "f": "(t*t-2)**2*(1+t*t)",
+    "interval": [
+      -2,
+      2
+    ],
+    "roots": [
+      -1.4142135623730951,
+      1.4142135623730951
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M7",
+    "mode": "multi",
+    "a": -2.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        -1.4142135623730951,
+        -1.4142135623730951
+      ],
+      [
+        1.4142135623730951,
+        1.4142135623730951
+      ]
+    ]
+  },
+  {
+    "id": "T172",
+    "group": "isolated",
+    "f": "(t*t-2)**2*(1+t*t)",
+    "interval": [
+      -2,
+      0
+    ],
+    "roots": [
+      -1.4142135623730951
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M7",
+    "mode": "window",
+    "a": -2.0,
+    "b": 0.0,
+    "solutions": [
+      [
+        -1.4142135623730951,
+        -1.4142135623730951
+      ]
+    ]
+  },
+  {
+    "id": "T173",
+    "group": "isolated",
+    "f": "(t*t-2)**2*(1+t*t)",
+    "interval": [
+      0,
+      2
+    ],
+    "roots": [
+      1.4142135623730951
+    ],
+    "optimum": 0,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M7",
+    "mode": "window",
+    "a": 0.0,
+    "b": 2.0,
+    "solutions": [
+      [
+        1.4142135623730951,
+        1.4142135623730951
+      ]
+    ]
+  },
+  {
+    "id": "T174",
+    "group": "multiple",
+    "f": "1+sin(t)*cos(t)",
+    "interval": [
+      -3.141592653589793,
+      3.141592653589793
+    ],
+    "roots": [
+      -0.7853981633974483,
+      2.356194490192345
+    ],
+    "optimum": 0.5,
+    "local": [
+      -3.141592653589793
+    ],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M8",
+    "mode": "multi",
+    "a": -3.141592653589793,
+    "b": 3.141592653589793,
+    "solutions": [
+      [
+        -0.7853981633974483,
+        -0.7853981633974483
+      ],
+      [
+        2.356194490192345,
+        2.356194490192345
+      ]
+    ]
+  },
+  {
+    "id": "T175",
+    "group": "isolated",
+    "f": "1+sin(t)*cos(t)",
+    "interval": [
+      -1.5707963267948966,
+      0
+    ],
+    "roots": [
+      -0.7853981633974483
+    ],
+    "optimum": 0.5,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M8",
+    "mode": "window",
+    "a": -1.5707963267948966,
+    "b": 0.0,
+    "solutions": [
+      [
+        -0.7853981633974483,
+        -0.7853981633974483
+      ]
+    ]
+  },
+  {
+    "id": "T176",
+    "group": "isolated",
+    "f": "1+sin(t)*cos(t)",
+    "interval": [
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "roots": [
+      2.356194490192345
+    ],
+    "optimum": 0.5,
+    "local": [],
+    "diff": true,
+    "shift": 0.0,
+    "proof": "M8",
+    "mode": "window",
+    "a": 1.5707963267948966,
+    "b": 3.141592653589793,
+    "solutions": [
+      [
+        2.356194490192345,
+        2.356194490192345
+      ]
+    ]
+  }
+]

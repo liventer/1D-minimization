@@ -1,0 +1,18 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.typ text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.pdf binary
+*.docx binary
+*.zip binary
+
+# Preserve the recorded checksums across platforms.
+report/results/*.csv -text whitespace=cr-at-eol
+report/results/*.json -text !eol whitespace=cr-at-eol
+report/results/*.svg -text whitespace=cr-at-eol

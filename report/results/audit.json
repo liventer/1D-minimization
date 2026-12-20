@@ -1,0 +1,10 @@
+{
+  "precision": 95,
+  "grid_points_per_case": 129,
+  "analytic_cases": 176,
+  "verified_main": 7440,
+  "verified_pilot": 4752,
+  "candidates": 33,
+  "checked_traces": 12192,
+  "status": "passed"
+}

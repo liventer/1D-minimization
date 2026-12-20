@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="405" viewBox="0 0 910 405">
+<rect width="100%" height="100%" fill="white"/>
+<text font-family="Times New Roman" font-size="24" fill="#192732" text-anchor="start" x="16" y="30">Доля ответов в пределах ε, %</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="345.0">70</text>
+<path d="M87 338.0L694 338.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="300.0">75</text>
+<path d="M87 293.0L694 293.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="255.0">80</text>
+<path d="M87 248.0L694 248.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="210.0">85</text>
+<path d="M87 203.0L694 203.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="165.0">90</text>
+<path d="M87 158.0L694 158.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="120.0">95</text>
+<path d="M87 113.0L694 113.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="end" x="76" y="75.0">100</text>
+<path d="M87 68.0L694 68.0" stroke="#bac6cd" stroke-width="1"/>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="90.0" y="369">10⁻²</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="208.8" y="369">10⁻⁴</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="327.6" y="369">10⁻⁶</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="446.4" y="369">10⁻⁸</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="565.2" y="369">10⁻¹⁰</text>
+<text font-family="Times New Roman" font-size="21" fill="#192732" text-anchor="middle" x="684.0" y="369">10⁻¹²</text>
+<polyline points="90.0,68.0 208.8,68.0 327.6,75.3170731707317 446.4,82.6341463414634 565.2,119.21951219512192 684.0,126.53658536585363" fill="none" stroke="#004c76" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="90.0" cy="68.0" r="5" fill="#004c76"/>
+<circle cx="208.8" cy="68.0" r="5" fill="#004c76"/>
+<circle cx="327.6" cy="75.3170731707317" r="5" fill="#004c76"/>
+<circle cx="446.4" cy="82.6341463414634" r="5" fill="#004c76"/>
+<circle cx="565.2" cy="119.21951219512192" r="5" fill="#004c76"/>
+<circle cx="684.0" cy="126.53658536585363" r="5" fill="#004c76"/>
+<path d="M719 98L759 98" stroke="#004c76" stroke-width="3"/>
+<circle cx="739" cy="98" r="5" fill="#004c76"/>
+<text font-family="Times New Roman" font-size="20" fill="#192732" text-anchor="start" x="770" y="105">ArmijoExpand</text>
+<polyline points="90.0,68.0 208.8,68.0 327.6,75.3170731707317 446.4,75.3170731707317 565.2,115.56097560975607 684.0,126.53658536585363" fill="none" stroke="#c55c00" stroke-width="3" stroke-dasharray="9 5"/>
+<rect x="85.0" y="63.0" width="10" height="10" fill="#c55c00"/>
+<rect x="203.8" y="63.0" width="10" height="10" fill="#c55c00"/>
+<rect x="322.6" y="70.3170731707317" width="10" height="10" fill="#c55c00"/>
+<rect x="441.4" y="70.3170731707317" width="10" height="10" fill="#c55c00"/>
+<rect x="560.2" y="110.56097560975607" width="10" height="10" fill="#c55c00"/>
+<rect x="679.0" y="121.53658536585363" width="10" height="10" fill="#c55c00"/>
+<path d="M719 145L759 145" stroke="#c55c00" stroke-width="3"/>
+<rect x="734" y="140" width="10" height="10" fill="#c55c00"/>
+<text font-family="Times New Roman" font-size="20" fill="#192732" text-anchor="start" x="770" y="152">Sachs</text>
+<polyline points="90.0,130.19512195121948 208.8,148.48780487804873 327.6,181.41463414634154 446.4,236.2926829268293 565.2,276.5365853658537 684.0,327.7560975609756" fill="none" stroke="#087657" stroke-width="3" stroke-dasharray="4 4"/>
+<path d="M90.0 123.19512195121948l7 12h-14Z" fill="#087657"/>
+<path d="M208.8 141.48780487804873l7 12h-14Z" fill="#087657"/>
+<path d="M327.6 174.41463414634154l7 12h-14Z" fill="#087657"/>
+<path d="M446.4 229.2926829268293l7 12h-14Z" fill="#087657"/>
+<path d="M565.2 269.5365853658537l7 12h-14Z" fill="#087657"/>
+<path d="M684.0 320.7560975609756l7 12h-14Z" fill="#087657"/>
+<path d="M719 192L759 192" stroke="#087657" stroke-width="3"/>
+<path d="M739 185l7 12h-14Z" fill="#087657"/>
+<text font-family="Times New Roman" font-size="20" fill="#192732" text-anchor="start" x="770" y="199">XuKong</text>
+<polyline points="90.0,68.0 208.8,68.0 327.6,75.3170731707317 446.4,111.90243902439022 565.2,126.53658536585363 684.0,126.53658536585363" fill="none" stroke="#783791" stroke-width="3" stroke-dasharray="12 5 3 5"/>
+<path d="M90.0 61.0l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M208.8 61.0l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M327.6 68.3170731707317l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M446.4 104.90243902439022l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M565.2 119.53658536585363l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M684.0 119.53658536585363l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<path d="M719 239L759 239" stroke="#783791" stroke-width="3"/>
+<path d="M739 232l7 7 -7 7 -7 -7Z" fill="#783791"/>
+<text font-family="Times New Roman" font-size="20" fill="#192732" text-anchor="start" x="770" y="246">Golden</text>
+<polyline points="90.0,68.0 208.8,68.0 327.6,75.3170731707317 446.4,75.3170731707317 565.2,126.53658536585363 684.0,126.53658536585363" fill="none" stroke="#393f49" stroke-width="3" stroke-dasharray="none"/>
+<path d="M84.0 62.0L96.0 74.0" stroke="#393f49" stroke-width="3"/>
+<path d="M84.0 74.0L96.0 62.0" stroke="#393f49" stroke-width="3"/>
+<path d="M202.8 62.0L214.8 74.0" stroke="#393f49" stroke-width="3"/>
+<path d="M202.8 74.0L214.8 62.0" stroke="#393f49" stroke-width="3"/>
+<path d="M321.6 69.3170731707317L333.6 81.3170731707317" stroke="#393f49" stroke-width="3"/>
+<path d="M321.6 81.3170731707317L333.6 69.3170731707317" stroke="#393f49" stroke-width="3"/>
+<path d="M440.4 69.3170731707317L452.4 81.3170731707317" stroke="#393f49" stroke-width="3"/>
+<path d="M440.4 81.3170731707317L452.4 69.3170731707317" stroke="#393f49" stroke-width="3"/>
+<path d="M559.2 120.53658536585363L571.2 132.53658536585363" stroke="#393f49" stroke-width="3"/>
+<path d="M559.2 132.53658536585363L571.2 120.53658536585363" stroke="#393f49" stroke-width="3"/>
+<path d="M678.0 120.53658536585363L690.0 132.53658536585363" stroke="#393f49" stroke-width="3"/>
+<path d="M678.0 132.53658536585363L690.0 120.53658536585363" stroke="#393f49" stroke-width="3"/>
+<path d="M719 286L759 286" stroke="#393f49" stroke-width="3"/>
+<path d="M733 280L745 292" stroke="#393f49" stroke-width="3"/>
+<path d="M733 292L745 280" stroke="#393f49" stroke-width="3"/>
+<text font-family="Times New Roman" font-size="20" fill="#192732" text-anchor="start" x="770" y="293">Fibonacci</text>
+</svg>

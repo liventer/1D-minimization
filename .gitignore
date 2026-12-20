@@ -1,0 +1,38 @@
+# Сборка и локальные инструменты
+/build*/
+/cmake-build-*/
+/out/
+/output/
+/.toolchain/
+/.typeset/
+/.deps/
+/tmp/
+/framework/bin/
+CMakeUserPresets.json
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Результаты новых запусков. Данные отчёта хранятся в report/results.
+/results/
+/run/
+/run-*/
+/quick/
+/alternative/
+/report/results/trace.csv
+/report/results/pilot_trace.csv
+/report/results/probes.csv
+
+# Редакторы и Python
+.vs/
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.pyc
+*.whl
+~$*
+.DS_Store
+Thumbs.db
