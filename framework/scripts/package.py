@@ -14,7 +14,7 @@ patterns = (
     'framework/README.md', 'framework/requirements.txt', 'framework/include/opt/*.hpp',
     'framework/src/*.cpp', 'framework/scripts/*.py', 'framework/tests/*.cpp',
     'framework/tests/*.py', 'framework/research/catalogue.json',
-    'report/Отчёт.pdf', 'report/Отчёт.docx', 'report/SHA256SUMS.txt',
+    'report/Отчёт.pdf', 'report/Отчёт.docx',
     'report/src/*.typ', 'report/results/README.md', 'report/results/traces.zip',
     'report/results/*.csv', 'report/results/*.json', 'report/results/*.svg',
 )
