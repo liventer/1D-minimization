@@ -3,8 +3,8 @@
 namespace opt {
 namespace {
 
-// Each rule is evaluated on the same unit descent ray. These are policies for
-// the acceptance test, not the CG or quasi-Newton directions of the papers.
+// Все правила проверяем вдоль одного и того же единичного направления спуска.
+// Из исходных работ заимствуем только условия приёма шага.
 enum class Rule {
     Weak, Strong, Relaxed, XuKong, Yu, ChenDu, Yuan17, Yuan20, DaiKou,
     HuangLiu, Bojari1, Bojari2, WeiWeak, WeiStrong, Window
@@ -32,7 +32,7 @@ struct Bojari {
 constexpr Bojari profile1{0.05, 0.05, 0.85, 1e-3, 1e-7};
 constexpr Bojari profile2{0.09, 0.01, 0.89, 1e-2, 1e-7};
 
-// Coefficients shared by all trials of one outer iteration.
+// Вычисляем коэффициенты один раз для всех проб на текущей внешней итерации.
 struct Conditions {
     Rule rule;
     Real base, slope, linear, lower, upper, slack, cap;
@@ -75,7 +75,7 @@ struct Conditions {
             break;
         }
         case Rule::Window:
-            // history includes the current value. Han et al., M=6.
+            // В окне Хана и соавторов учитываем текущее значение и до шести предыдущих.
             for (std::size_t j = 1; j <= 6 && j < s.history.size(); ++j)
                 base = max(base, s.history[s.history.size() - 1 - j]);
             break;
@@ -83,7 +83,7 @@ struct Conditions {
         }
     }
 
-    // The Bojari exponential is reused only when the derivative is needed.
+    // В правиле Bojari сохраняем экспоненту для последующей проверки кривизны.
     Real threshold(Real t, Real& h) const {
         switch (rule) {
         case Rule::Yu:
@@ -113,7 +113,7 @@ struct Conditions {
         }
     }
 
-    // Negative means the trial is too short, positive means too long.
+    // Возвращаем −1 для слишком короткого шага, 1 для слишком длинного и 0 для допустимого.
     int curvature(Real t, Real q, Real h) const {
         Real lo = lower, hi = upper;
         switch (rule) {
@@ -149,8 +149,8 @@ struct Bracket {
     Real left, right, f_left, f_right, q_left;
     bool bounded = false;
 
-    // Minimize the quadratic through both values and the left slope.
-    // Fixed clipping guards against repeated trials near an endpoint.
+    // Строим параболу по значениям на концах отрезка и производной на левом конце.
+    // Ограничиваем положение её минимума, чтобы пробы не скапливались у границ.
     Real quadratic() const {
         const Real w = right - left;
         const Real u = -q_left * w;
@@ -199,7 +199,7 @@ public:
                 box.q_left = q;
             }
             if (!box.bounded) {
-                // A feasible endpoint does not automatically pass curvature.
+                // Даже на границе допустимого отрезка шаг должен удовлетворять условию кривизны.
                 if (t >= s.limit) return {};
                 t = min(s.limit, 2 * t);
             } else {
@@ -211,11 +211,11 @@ public:
         return {};
     }
 };
-} // namespace
+} // безымянное пространство имён
 
 std::vector<std::unique_ptr<LineSearch>> wolfe_methods() {
     std::vector<std::unique_ptr<LineSearch>> out;
     for (const auto& v : variants) out.push_back(std::make_unique<Wolfe>(v));
     return out;
 }
-} // namespace opt
+} // пространство имён opt

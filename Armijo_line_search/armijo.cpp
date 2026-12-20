@@ -18,6 +18,7 @@ public:
     }
 
     Step search(Oracle& o, const State& s) const override {
+        // В начале каждой траектории сбрасываем предыдущую оценку кривизны.
         if (s.k == 0) previous_l_ = 0;
         if (!Backtracking::valid(s)) return {};
 
@@ -33,6 +34,7 @@ public:
             break;
         case Rule::Wan:
         case Rule::Shi:
+            // У правил Wan и Shi противоположные знаки квадратичной поправки.
             test.quadratic = (rule_ == Rule::Wan ? -0.5 : 0.5)
                              * Backtracking::c * Backtracking::curvature(s);
             break;
@@ -46,7 +48,7 @@ public:
         return test.search(o, s, [](Real f, Real rhs) { return f <= rhs; });
     }
 };
-} // namespace
+} // безымянное пространство имён
 
 std::vector<std::unique_ptr<LineSearch>> armijo_methods() {
     std::vector<std::unique_ptr<LineSearch>> methods;
@@ -62,4 +64,4 @@ std::vector<std::unique_ptr<LineSearch>> armijo_methods() {
     add(Rule::ArmijoExpand, "ArmijoExpand");
     return methods;
 }
-} // namespace opt
+} // пространство имён opt

@@ -27,7 +27,7 @@ Real recent(const State& s, bool average = false) {
 class Nonmonotone final : public LineSearch {
     Rule rule_;
     const char* label_;
-    // One instance per solver. k == 0 starts an independent trajectory.
+    // У каждого метода своя память. При k == 0 начинается новая траектория.
     mutable Memory mem_;
 
 public:
@@ -70,7 +70,7 @@ public:
             break;
         case Rule::Ahookhosh:
             test.reference = mem_.reference;
-            // Keep the corrected slope negative for a unit descent direction.
+            // Ограничиваем поправку, чтобы наклон вдоль единичного направления оставался отрицательным.
             test.slope += min(0.1 * s.g * s.g, -0.5 * test.slope);
             break;
         case Rule::Sachs:
@@ -95,7 +95,7 @@ public:
 
         bool second = false;
         return test.search(o, s, [&](Real f, Real rhs) {
-            // Huang et al. (2018), Algorithm 1. Reuse this trial on fallback.
+            // В алгоритме 1 Хуана и соавторов (2018) обе проверки используют одно значение функции.
             if (extended && !second) {
                 const Real candidate = (w * mem_.reference + f) / next_q;
                 if (!(candidate <= rhs)) return false;
@@ -122,7 +122,7 @@ public:
         });
     }
 };
-} // namespace
+} // безымянное пространство имён
 
 std::vector<std::unique_ptr<LineSearch>> nonmonotone_methods() {
     std::vector<std::unique_ptr<LineSearch>> methods;
@@ -142,4 +142,4 @@ std::vector<std::unique_ptr<LineSearch>> nonmonotone_methods() {
     add(Rule::Ahookhosh, "Ahookhosh");
     return methods;
 }
-} // namespace opt
+} // пространство имён opt

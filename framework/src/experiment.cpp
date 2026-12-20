@@ -34,8 +34,9 @@ bool contains(const Problem& p,double a,double b){
     for(const auto& [l,r]:p.solutions) if(l<=b && r>=a) return true;
     return false;
 }
-// Offline only. Two distinct objective values rule out one outer subinterval
-// for a valley-shaped function. Equal values carry no reliable information.
+// Восстанавливаем отрезок после завершения поиска. Для унимодальной функции
+// по двум разным значениям можно отсечь часть отрезка со стороны худшей точки.
+// При равенстве значений оставляем границы без изменений.
 struct Observer {
     double a,b;
     std::optional<Trial> best;
@@ -74,7 +75,7 @@ Experiment::Experiment(Protocol config,fs::path dir)
     const std::set<double> eps(config_.tolerances.begin(),config_.tolerances.end());
     if(eps.size()!=config_.tolerances.size())
         throw std::invalid_argument("duplicate eps");
-    // Distinct fractions can round to the same coordinate on a short interval.
+    // На коротком отрезке разным долям после округления может соответствовать одна точка.
     for(const auto& p:problems_) if(p.g){
         std::set<double> starts;
         for(double f:config_.fractions)
@@ -198,8 +199,8 @@ void Experiment::execute() const {
                     run(p,*rule,eps,f,results,&trace,&probes);
                     ++runs;
                 }
-            // Interval solvers have no starting point. Do not duplicate them
-            // when averaging across starts. Their initial estimate is the midpoint.
+            // Интервальные методы начинают с середины отрезка. Для каждого допуска
+            // запускаем их один раз, независимо от числа стартов методов спуска.
             for(const auto& rule:intervals){
                 run(p,*rule,eps,0.5,results,&trace,&probes);
                 ++runs;
@@ -220,4 +221,4 @@ void Experiment::execute() const {
     metadata<<"]}\n";
     std::cout<<runs<<" study runs\n";
 }
-} // namespace opt
+} // пространство имён opt

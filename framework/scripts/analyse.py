@@ -1,4 +1,4 @@
-"""Aggregate comparable runs and draw vector plots, using the standard library only."""
+"""Сводные таблицы и векторные графики для сравнения методов. Нужна только стандартная библиотека."""
 import csv, json, statistics, math, sys
 from pathlib import Path
 from itertools import groupby
@@ -69,7 +69,7 @@ for g in ['common','interior','edge','offset','multiple','isolated','scaled','ki
         if (g,m,0) in summary:
             s=summary[g,m,0]
             print(g,m,s['ok'],s['n'],s['first'],s['full'],s['lost'],s['lost_obs'])
-# Lines and marker shapes are both differentiated for grayscale printing.
+# Разные штрихи и формы маркеров помогают различать методы при чёрно-белой печати.
 colors=['#004c76','#c55c00','#087657','#783791','#393f49']
 def chart(file,title,xticks,series,low,high,ticks):
     width,height=910,405
@@ -99,7 +99,7 @@ def chart(file,title,xticks,series,low,high,ticks):
                 line(x-6,y-6,x+6,y+6,color,3)
                 line(x-6,y+6,x+6,y-6,color,3)
         dash=['','9 5','4 4','12 5 3 5',''][names.index(m)]
-        # A median is undefined when all runs failed. Leave a gap in the curve.
+        # Если все запуски неудачны, медиана не определена. Оставляем разрыв на графике.
         for valid,segment in groupby(enumerate(v),lambda pair:pair[1] is not None):
             if not valid:continue
             xy=[(X(k),Y(t)) for k,t in segment]
@@ -128,7 +128,8 @@ chart('cost.svg','Медиана числа операций до точност
 s=compare('pct')
 lo=min(90,math.floor(min(min(v) for m,v in s)/10)*10)
 chart('success.svg','Доля ответов в пределах ε, %',xticks,s,lo,100,range(lo,101,5 if lo>=60 else 10))
-# Empirical first-hit distribution. The denominator includes unsuccessful runs.
+# Для каждого порога считаем долю успешных запусков, уложившихся в него
+# до первого попадания в допуск. В знаменателе учитываем все запуски.
 target=min(eps,key=lambda e:abs(math.log10(e)+6))
 ticks=list(range(0,3201,200))
 series=[]

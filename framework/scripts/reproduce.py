@@ -1,4 +1,4 @@
-"""Build, test and repeat the reference series. Run from any working directory."""
+"""Сборка, тестирование и повторение исходной серии. Запускать можно из любой папки."""
 import argparse
 import os
 from pathlib import Path
@@ -16,7 +16,7 @@ def prepend(name,items):
 def find_cmake():
     if os.name != 'nt' or shutil.which('cmake'):
         return
-    # Visual Studio can ship CMake and Ninja without adding them to PATH.
+    # Visual Studio может установить CMake и Ninja без добавления их каталогов в PATH.
     vswhere = Path(os.environ['ProgramFiles(x86)']) / 'Microsoft Visual Studio/Installer/vswhere.exe'
     if not vswhere.is_file():
         return

@@ -79,4 +79,4 @@ std::vector<std::unique_ptr<Minimizer>> descent_methods(){
     append(wolfe_methods());
     return out;
 }
-} // namespace opt
+} // пространство имён opt

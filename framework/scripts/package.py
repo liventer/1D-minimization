@@ -1,4 +1,4 @@
-"""Create and verify a portable archive from the repository and optional build."""
+"""Создание и проверка архива проекта с готовой сборкой, если она есть."""
 import hashlib
 from pathlib import Path
 import zipfile
@@ -7,7 +7,7 @@ root = Path(__file__).resolve().parents[2]
 archive = root / 'output/minimization-project.zip'
 archive.parent.mkdir(parents=True, exist_ok=True)
 
-# Include the published series. Local runs and toolchains stay outside the archive.
+# В архив включаем данные отчёта. Результаты местных запусков и средства сборки пропускаем.
 patterns = (
     'README.md', 'CMakeLists.txt', '.gitignore', '.gitattributes',
     '*_search/README.md', '*_search/*.cpp', '*_search/*.typ', '*_search/*.pdf',

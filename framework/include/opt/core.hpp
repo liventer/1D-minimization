@@ -40,7 +40,7 @@ struct Tracking {
 };
 inline void tick(Count Cost::*field, Count n = 1) { if (active) active->tick(field,n); }
 
-// Numerical work is counted at source level, independently of compiler lowering.
+// Считаем операции в исходном коде независимо от того, как их реализует компилятор.
 class Real {
     double v_;
 public:
@@ -145,4 +145,4 @@ std::vector<std::unique_ptr<LineSearch>> nonmonotone_methods();
 std::vector<std::unique_ptr<LineSearch>> decrease_methods();
 std::vector<std::unique_ptr<Minimizer>> interval_methods();
 std::vector<std::unique_ptr<Minimizer>> descent_methods();
-} // namespace opt
+} // пространство имён opt

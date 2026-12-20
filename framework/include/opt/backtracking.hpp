@@ -2,8 +2,8 @@
 #include "opt/core.hpp"
 
 namespace opt {
-// Shared trial geometry and operation accounting for both decrease families.
-// Each rule sets its own reference, slope and optional quadratic correction.
+// Правила Армихо и немонотонного поиска используют общий цикл дробления шага.
+// Каждое правило задаёт опорное значение, наклон и при необходимости квадратичную поправку.
 struct Backtracking {
     static constexpr double c = 1e-4;
     Real alpha, reference, slope, coefficient = c;
@@ -25,7 +25,7 @@ struct Backtracking {
         return -s.slope / s.initial;
     }
 
-    // Keep the last raw estimate, not the maximum over the preceding window.
+    // Для следующего окна сохраняем текущую оценку кривизны до взятия максимума.
     Real window(const State& s, Real& previous) {
         Real l = curvature(s);
         if (s.k > 0) {
@@ -51,4 +51,4 @@ struct Backtracking {
         return {};
     }
 };
-} // namespace opt
+} // пространство имён opt

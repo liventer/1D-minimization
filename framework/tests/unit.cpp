@@ -203,11 +203,11 @@ void acceptance() {
             State second = ray(1, 2.25, 1);
             second.history = {4, 1};
             const auto next = rule->search(o, second);
-            // Trial at -1.25 has value 1.5625. GLL reference 4, ZH reference 2.
+            // В точке −1,25 значение функции равно 1,5625. Опора GLL равна 4, а ZhangHager — 2.
             require(next.ok && (next.fx > second.fx) == (id != "Armijo"),
                     id + " nonmonotone allowance");
             (void)rule->search(o, ray(2, 1));
-            second.initial = 2.75; // 3.0625 is acceptable only with reference 4.
+            second.initial = 2.75; // Значение 3,0625 допустимо только при опоре 4.
             const auto distinguish = rule->search(o, second);
             require(distinguish.ok && (distinguish.alpha == 2.75) == (id == "GLL"),
                     id + " history reference");
@@ -244,8 +244,8 @@ void full_descent(){
         };
         if(id=="Armijo" || id=="GLL" || id=="ArmijoExpand") cost(46,50);
         if(id=="Sachs") cost(51,55);
-        // Relative to WW, building both bounds adds four operations, testing
-        // the upper bound adds one more comparison.
+        // По сравнению с WW вычисление двух границ требует четырёх дополнительных
+        // операций, а проверка верхней границы добавляет ещё одно сравнение.
         if(id=="XuKong") cost(56,59);
         if(id=="ZhangHager") cost(51,55);
         if(id=="WW") cost(51,54);
@@ -293,7 +293,7 @@ void catalogue_checks() {
     }
     require(controls >= 120 && smooth > 100, "catalogue coverage");
 }
-} // namespace
+} // безымянное пространство имён
 
 int main() {
     try {

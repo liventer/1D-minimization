@@ -49,7 +49,7 @@
     [#block(breakable: false)[
       #h(12.5mm)#(i+1).~#entry#{
         if id.starts-with("http") {
-          [ — URL: #link(id, id.replace("/", "/\u{200B}")) (дата обращения #if id.contains("nist.gov") [20.12.2026] else [17.12.2026]).]
+          [ — URL: #link(id, id.replace("/", "/\u{200B}")).]
         } else if id != "" {
           [ — DOI #link("https://doi.org/" + id, box(id)).]
         }

@@ -1,4 +1,4 @@
-"""Audit a new run or verify the published series without changing it."""
+"""Проверка новой серии или сверка опубликованных результатов без изменения файлов."""
 import argparse
 import ast
 import csv
@@ -32,7 +32,7 @@ def rows(name):
         yield from csv.DictReader(f)
 
 def function(s):
-    """Compile the local AST into arithmetic on mpf operands, preserving decimal constants."""
+    """Преобразует дерево выражения в операции над числами mpf с сохранением десятичных констант."""
     def node(e):
         if isinstance(e,ast.Name) and e.id=='t': return lambda t:t
         if isinstance(e,ast.Constant):
@@ -74,7 +74,7 @@ def errors(i,x):
 def key(r):
     return r['id'],r['method'],r['eps'],r['start']
 def run(output):
-    # A failed rerun must never leave an earlier "passed" verdict in place.
+    # Удаляем прежний результат, чтобы при сбое не осталось отметки об успешной проверке.
     (output/'audit.json').unlink(missing_ok=True)
     check(protocol["cases"]==len(cases),"catalogue size mismatch")
     eps=set(protocol['eps'])

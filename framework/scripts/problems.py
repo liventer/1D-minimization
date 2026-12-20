@@ -1,7 +1,7 @@
-"""Definitions shared by the C++ generator and the independent analytic audit.
+"""Общий каталог для генерации кода C++ и независимой проверки аналитических решений.
 
-Each formula is written in t = x - shift. Roots are specified in t coordinates.
-Only the definitions below (never external input) enter the expression compiler.
+Формулы и координаты минимумов заданы в переменной t = x - shift.
+Генератор разбирает только выражения из этого файла.
 """
 from math import pi, sqrt, log, exp
 from dataclasses import dataclass
@@ -25,7 +25,7 @@ def block(group, proof, functions, interval=(-1.5, 2.), diff=True):
         cases.append(Case(group, formula, interval, diff=diff,
                           shift=[.125,-.375,.625,-.25,.875][len(cases)%5], proof=proof))
 
-# Sequestered selection suite. No formula appears in the main benchmark.
+# Формулы для предварительного отбора не повторяются в контрольной серии.
 block("pilot","P", """
 t*t*(2+t*t)+log1p(t**6)
 t*t*(2+t+t**4+t**8+t**10)

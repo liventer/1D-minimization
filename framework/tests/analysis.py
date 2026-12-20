@@ -1,4 +1,4 @@
-"""Regression tests for the analysis of short C++ runs (standard library only)."""
+"""Проверка анализа коротких серий запусков программы на C++ средствами стандартной библиотеки."""
 import csv
 import shutil
 import subprocess
@@ -27,7 +27,7 @@ with tempfile.TemporaryDirectory() as temp:
     analyse(folder)
     with (folder / "results.csv").open(newline="", encoding="utf-8") as f:
         runs = list(csv.DictReader(f))
-    # Synthetic extremes test the axes and missing medians, not the solvers.
+    # Задаём доли успехов 0 и 100 %, чтобы проверить шкалы графиков и обработку отсутствующих медиан.
     for success in ("1", "0"):
         with (folder / "results.csv").open("w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=list(runs[0]))
